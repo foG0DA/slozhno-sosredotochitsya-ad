@@ -2,3 +2,13 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+  --bg-image: url('../images/cover-image-dark.png');
+  --bg-color: #000028;
+  --accent-color: #ff0070;
+  --highlight-color: #ff0070;
+  --title-color: #d100ff;
+  --text-color: #ffbfdf;
+  --decor-text-color: #000028;
+  --hover-border-color: rgb(255 0 112 / 0.3);
+}

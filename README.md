@@ -1,0 +1,1 @@
+https://github.com/foG0DA/slozhno-sosredotochitsya-ad/commits/main/
